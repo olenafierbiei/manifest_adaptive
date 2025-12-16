@@ -1,0 +1,68 @@
+main {
+  margin: 30px;
+}
+
+h1 {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 16px;
+  letter-spacing: 5px;
+
+}
+
+h2 {
+  font-family: Red Hat Display;
+  font-weight: 600;
+  font-size: 48px;
+  letter-spacing: 0.5px;
+  margin: 50px 0 50px 0;
+}
+
+h3 {
+  font-family: Red Hat Display;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 28px;
+  letter-spacing: 1px;
+  margin: 50px 0 50px 0;
+}
+
+p {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 19px;
+  leading-trim: NONE;
+  line-height: 32px;
+  letter-spacing: 0.5px;
+  color: #565656;
+  margin: 50px 0 50px 0;
+}
+
+footer {
+  background-color: #F4F4F4;
+  padding: 30px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul {
+  padding: 0;
+  display: flex;
+
+}
+
+ul li {
+  list-style: none;
+  padding: 5px;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+#d1 {}
