@@ -63,6 +63,12 @@ ul li {
 a {
   text-decoration: none;
   color: black;
+
 }
 
-#d1 {}
+#d1 {
+  margin: 20px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
